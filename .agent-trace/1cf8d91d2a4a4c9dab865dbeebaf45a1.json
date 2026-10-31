@@ -1,0 +1,884 @@
+{
+  "version": "0.1",
+  "id": "d9d5e308-5a19-434b-9328-400ac7650641",
+  "timestamp": "2026-10-31T10:28:48+00:00",
+  "tool": {
+    "name": "BESSER Spec-Driven Agent",
+    "version": "8.6.1"
+  },
+  "files": [
+    {
+      "path": ".besser/project.json",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "unknown"
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 6,
+              "content_hash": "sha256:8bd01fb222efce227dc47acd97e2c5333fcc9c1b3448304ce5acd69f8e770b1b"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": ".gitignore",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "ai",
+            "model_id": "minimax/minimax-m3.1-flash"
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 20,
+              "content_hash": "sha256:0f28dc29979a49dd45c6946077089c231420c6a521516e4fe6a37b416c4476c1"
+            }
+          ],
+          "related": [
+            {
+              "type": "session",
+              "url": "urn:besser:run:1cf8d91d2a4a4c9dab865dbeebaf45a1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "README.md",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "unknown"
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 14,
+              "content_hash": "sha256:66e63947764d9b534f1929917090262d25f1827c678c48c5a1be28d36d4beddd"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "backend/Dockerfile",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "ai",
+            "model_id": "minimax/minimax-m3.1-flash"
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 14,
+              "content_hash": "sha256:ade2e027b4714714413f5684e96c13c587ce01ab75fce2752da8d923d4759433"
+            }
+          ],
+          "related": [
+            {
+              "type": "session",
+              "url": "urn:besser:run:1cf8d91d2a4a4c9dab865dbeebaf45a1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "backend/bal_stdlib.py",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "unknown"
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 104,
+              "content_hash": "sha256:ea06a261d389c9c79b44997fdbe6ec1484fa4da3bee99504bdb32ed3430cd715"
+            }
+          ],
+          "related": [
+            {
+              "type": "generator",
+              "url": "urn:besser:generator:backend@8.6.1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "backend/database.py",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "unknown"
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 48,
+              "content_hash": "sha256:aa1a1050ebcbed6e6d6987f7bba0482410278bc7c76d2ce77792a0830f5e829f"
+            }
+          ],
+          "related": [
+            {
+              "type": "generator",
+              "url": "urn:besser:generator:backend@8.6.1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "backend/main_api.py",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "unknown"
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 225,
+              "content_hash": "sha256:1934b8ee521ceab182ac8715c2150e99be82efbe63f4693577ecf968269e2f33"
+            }
+          ],
+          "related": [
+            {
+              "type": "generator",
+              "url": "urn:besser:generator:backend@8.6.1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "backend/pydantic_classes.py",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "unknown"
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 71,
+              "content_hash": "sha256:a532bd3d1391f30c36a6aa1d9a789ea4f051eb17afb463fa7dbaa8332a4f48fc"
+            }
+          ],
+          "related": [
+            {
+              "type": "generator",
+              "url": "urn:besser:generator:backend@8.6.1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "backend/requirements.txt",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "unknown"
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 6,
+              "content_hash": "sha256:659bd56f8b8150701992e4a514a04ba61d2b591066be3c86b5915beb1f26f28d"
+            }
+          ],
+          "related": [
+            {
+              "type": "generator",
+              "url": "urn:besser:generator:backend@8.6.1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "backend/routers/amenity.py",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "unknown"
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 168,
+              "content_hash": "sha256:1abee6c595c668e2d693a4bd1450ac1885eaa1320e81689706fa6d6ba4b29a75"
+            }
+          ],
+          "related": [
+            {
+              "type": "generator",
+              "url": "urn:besser:generator:backend@8.6.1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "backend/routers/booking.py",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "unknown"
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 303,
+              "content_hash": "sha256:b5ae4c6d604fb90309b80796611835c2d7441e0d8fa1c43ae851cb2c1a3caf68"
+            }
+          ],
+          "related": [
+            {
+              "type": "generator",
+              "url": "urn:besser:generator:backend@8.6.1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "backend/routers/guest.py",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "unknown"
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 280,
+              "content_hash": "sha256:360fcc16e374a44d9bfefdfa10b35bee5f02bc59baf0ab6d1a9ddd524729dec8"
+            }
+          ],
+          "related": [
+            {
+              "type": "generator",
+              "url": "urn:besser:generator:backend@8.6.1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "backend/routers/hotel.py",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "unknown"
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 280,
+              "content_hash": "sha256:ff727d0bc963c11bff7242b6e40486ca59fe76b8c5f0306127bc8897a91852f4"
+            }
+          ],
+          "related": [
+            {
+              "type": "generator",
+              "url": "urn:besser:generator:backend@8.6.1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "backend/routers/payment.py",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "unknown"
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 205,
+              "content_hash": "sha256:6f7a7529d1cc6a85a0cf0c37437f3bd30a645ed18f05fee0836aca843467858e"
+            }
+          ],
+          "related": [
+            {
+              "type": "generator",
+              "url": "urn:besser:generator:backend@8.6.1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "backend/routers/review.py",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "unknown"
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 168,
+              "content_hash": "sha256:c0ae968343863a645a8e515de9759f5b2bce0630007813c26a48690e6daa54d4"
+            }
+          ],
+          "related": [
+            {
+              "type": "generator",
+              "url": "urn:besser:generator:backend@8.6.1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "backend/routers/room.py",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "unknown"
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 298,
+              "content_hash": "sha256:8adf2963738b7786171bed9dd9b09e490df6a6c13e967fe29a5090d9ead882b7"
+            }
+          ],
+          "related": [
+            {
+              "type": "generator",
+              "url": "urn:besser:generator:backend@8.6.1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "backend/sql_alchemy.py",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "unknown"
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 161,
+              "content_hash": "sha256:635cf6ad2db73682adbb67aaae5374376b786d118263766815337ee08e2fa97c"
+            }
+          ],
+          "related": [
+            {
+              "type": "generator",
+              "url": "urn:besser:generator:backend@8.6.1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "besser/BUML/metamodel/structural.py",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "ai",
+            "model_id": "minimax/minimax-m3.1-flash"
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 119,
+              "content_hash": "sha256:1474a59bab9456c834690fa4d2fceb35985c0bea9c0dedf7305fdf84e6818e30"
+            }
+          ],
+          "related": [
+            {
+              "type": "session",
+              "url": "urn:besser:run:1cf8d91d2a4a4c9dab865dbeebaf45a1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "besser/__init__.py",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "ai",
+            "model_id": "minimax/minimax-m3.1-flash"
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 8,
+              "content_hash": "sha256:0138572c772290ba8d8da6125c2abdbc278f1530f610d287a288c3f20cbcc9b3"
+            }
+          ],
+          "related": [
+            {
+              "type": "session",
+              "url": "urn:besser:run:1cf8d91d2a4a4c9dab865dbeebaf45a1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "docker-compose.yml",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "ai",
+            "model_id": "minimax/minimax-m3.1-flash"
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 23,
+              "content_hash": "sha256:af1b90f4b61dca01b65e6dfe6ff005565c3108c2f35c422de034c69571500840"
+            }
+          ],
+          "related": [
+            {
+              "type": "session",
+              "url": "urn:besser:run:1cf8d91d2a4a4c9dab865dbeebaf45a1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "frontend/Dockerfile",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "ai",
+            "model_id": "minimax/minimax-m3.1-flash"
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 20,
+              "content_hash": "sha256:8cf228c79c7a3b959e5c62bbeabdb87bec98949bba9994e5c5a8cea3f6624339"
+            }
+          ],
+          "related": [
+            {
+              "type": "session",
+              "url": "urn:besser:run:1cf8d91d2a4a4c9dab865dbeebaf45a1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "frontend/index.html",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "ai",
+            "model_id": "minimax/minimax-m3.1-flash"
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 12,
+              "content_hash": "sha256:628124b54ef4b048f31b1f477eb813d8225a10731351b2a553bf026d64d92bf7"
+            }
+          ],
+          "related": [
+            {
+              "type": "session",
+              "url": "urn:besser:run:1cf8d91d2a4a4c9dab865dbeebaf45a1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "frontend/package-lock.json",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "ai",
+            "model_id": "minimax/minimax-m3.1-flash"
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 1792,
+              "content_hash": "sha256:b5f0924d971e371a2d0a745cd0d9142c314111b4a58dc6127ec77e944a97a163"
+            }
+          ],
+          "related": [
+            {
+              "type": "session",
+              "url": "urn:besser:run:1cf8d91d2a4a4c9dab865dbeebaf45a1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "frontend/package.json",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "ai",
+            "model_id": "minimax/minimax-m3.1-flash"
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 22,
+              "content_hash": "sha256:f8573627be8bb79b934c4dee285e4a97bebf53862d4a97124e8a2a45472e0f38"
+            }
+          ],
+          "related": [
+            {
+              "type": "session",
+              "url": "urn:besser:run:1cf8d91d2a4a4c9dab865dbeebaf45a1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "frontend/src/App.jsx",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "ai",
+            "model_id": "minimax/minimax-m3.1-flash"
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 61,
+              "content_hash": "sha256:7a5bbce8dce6c5128ce14e1de2f916c6da72598c8827e6b652dd59680e03242a"
+            }
+          ],
+          "related": [
+            {
+              "type": "session",
+              "url": "urn:besser:run:1cf8d91d2a4a4c9dab865dbeebaf45a1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "frontend/src/api.js",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "ai",
+            "model_id": "minimax/minimax-m3.1-flash"
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 118,
+              "content_hash": "sha256:b9fe3d8043c0dd8607320288f43de59f420d13b1ef20e69f15ebd480dc0ae981"
+            }
+          ],
+          "related": [
+            {
+              "type": "session",
+              "url": "urn:besser:run:1cf8d91d2a4a4c9dab865dbeebaf45a1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "frontend/src/main.jsx",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "ai",
+            "model_id": "minimax/minimax-m3.1-flash"
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 13,
+              "content_hash": "sha256:d98bdefb424215878f0865bd097c509cfcff4a1584ce8d5128044124d778e8e1"
+            }
+          ],
+          "related": [
+            {
+              "type": "session",
+              "url": "urn:besser:run:1cf8d91d2a4a4c9dab865dbeebaf45a1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "frontend/src/pages/AmenityList.jsx",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "ai",
+            "model_id": "minimax/minimax-m3.1-flash"
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 181,
+              "content_hash": "sha256:781b2b94bc5cfde5e0f36f9af1de496a4fec756e76d57098c888b28cda878fff"
+            }
+          ],
+          "related": [
+            {
+              "type": "session",
+              "url": "urn:besser:run:1cf8d91d2a4a4c9dab865dbeebaf45a1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "frontend/src/pages/BookingList.jsx",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "ai",
+            "model_id": "minimax/minimax-m3.1-flash"
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 238,
+              "content_hash": "sha256:a3257d0d3497493b6da58ea13dfd3e878850d4245206f726ea022c7f22c0fc7a"
+            }
+          ],
+          "related": [
+            {
+              "type": "session",
+              "url": "urn:besser:run:1cf8d91d2a4a4c9dab865dbeebaf45a1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "frontend/src/pages/GuestList.jsx",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "ai",
+            "model_id": "minimax/minimax-m3.1-flash"
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 189,
+              "content_hash": "sha256:2ff0e34925c2180c62116dac66a3205ae23c292ca5eeb03daf75e0b64c628f44"
+            }
+          ],
+          "related": [
+            {
+              "type": "session",
+              "url": "urn:besser:run:1cf8d91d2a4a4c9dab865dbeebaf45a1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "frontend/src/pages/Home.jsx",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "ai",
+            "model_id": "minimax/minimax-m3.1-flash"
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 57,
+              "content_hash": "sha256:731582030bf63ee10a42ff41c910aa9a76fa053410cf67dd3cd79a2578055110"
+            }
+          ],
+          "related": [
+            {
+              "type": "session",
+              "url": "urn:besser:run:1cf8d91d2a4a4c9dab865dbeebaf45a1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "frontend/src/pages/HotelList.jsx",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "ai",
+            "model_id": "minimax/minimax-m3.1-flash"
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 189,
+              "content_hash": "sha256:37c231a02a31222b83f1d2f99a09336877049ead18487e40ba6957f8065d7b57"
+            }
+          ],
+          "related": [
+            {
+              "type": "session",
+              "url": "urn:besser:run:1cf8d91d2a4a4c9dab865dbeebaf45a1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "frontend/src/pages/PaymentList.jsx",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "ai",
+            "model_id": "minimax/minimax-m3.1-flash"
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 204,
+              "content_hash": "sha256:47e30c4023e759fc4f6c244e526afb325dbee28084dfac1a2bb913898171e6ff"
+            }
+          ],
+          "related": [
+            {
+              "type": "session",
+              "url": "urn:besser:run:1cf8d91d2a4a4c9dab865dbeebaf45a1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "frontend/src/pages/ReviewList.jsx",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "ai",
+            "model_id": "minimax/minimax-m3.1-flash"
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 181,
+              "content_hash": "sha256:9952a014eb77f41fea0c72775ee7884944d4b000df285fed2d264ebc11f3e1f3"
+            }
+          ],
+          "related": [
+            {
+              "type": "session",
+              "url": "urn:besser:run:1cf8d91d2a4a4c9dab865dbeebaf45a1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "frontend/src/pages/RoomList.jsx",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "ai",
+            "model_id": "minimax/minimax-m3.1-flash"
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 216,
+              "content_hash": "sha256:cbc1acbe3c2b363680c23aa672ff2bec74e9c90feb63584a022c8ea0f33b798f"
+            }
+          ],
+          "related": [
+            {
+              "type": "session",
+              "url": "urn:besser:run:1cf8d91d2a4a4c9dab865dbeebaf45a1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "frontend/src/styles.css",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "ai",
+            "model_id": "minimax/minimax-m3.1-flash"
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 351,
+              "content_hash": "sha256:9d582d546bd896ab29a7af7296717bb6a29c60975d97086d78cb533a6978310a"
+            }
+          ],
+          "related": [
+            {
+              "type": "session",
+              "url": "urn:besser:run:1cf8d91d2a4a4c9dab865dbeebaf45a1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "frontend/vite.config.js",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "ai",
+            "model_id": "minimax/minimax-m3.1-flash"
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 17,
+              "content_hash": "sha256:38f0cf625c8459e32543d84b4f3fa114959a1ab98dc4723d7d80fa4f837d0a7a"
+            }
+          ],
+          "related": [
+            {
+              "type": "session",
+              "url": "urn:besser:run:1cf8d91d2a4a4c9dab865dbeebaf45a1"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "org.besser-pearl": {
+      "run_id": "1cf8d91d2a4a4c9dab865dbeebaf45a1",
+      "lines": {
+        "generator": 2317,
+        "ai": 4045,
+        "human": 0,
+        "unknown": 20
+      },
+      "model_id": "minimax/minimax-m3.1-flash"
+    }
+  }
+}
