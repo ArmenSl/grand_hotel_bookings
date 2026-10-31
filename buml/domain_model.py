@@ -49,7 +49,8 @@ Booking.attributes={Booking_check_in, Booking_check_out, Booking_status}
 # Guest class attributes and methods
 Guest_name: Property = Property(name="name", type=StringType)
 Guest_phone: Property = Property(name="phone", type=StringType)
-Guest.attributes={Guest_name, Guest_phone}
+Guest_email: Property = Property(name="email", type=StringType)
+Guest.attributes={Guest_email, Guest_name, Guest_phone}
 
 # Hotel class attributes and methods
 Hotel_name: Property = Property(name="name", type=StringType)

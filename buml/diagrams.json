@@ -246,11 +246,12 @@
                   "x": 435,
                   "y": -205,
                   "width": 210,
-                  "height": 100
+                  "height": 130
                 },
                 "attributes": [
                   "8a580295-730c-4d48-83de-bd2fcbbef680",
-                  "36c3c82e-b86d-4406-8772-03e31a02849f"
+                  "36c3c82e-b86d-4406-8772-03e31a02849f",
+                  "976f871b-4e59-4681-996f-77efad5f38f9"
                 ],
                 "methods": []
               },
@@ -285,6 +286,29 @@
                 "bounds": {
                   "x": 435.5,
                   "y": -134.5,
+                  "width": 209,
+                  "height": 30
+                },
+                "code": "",
+                "visibility": "public",
+                "attributeType": "str",
+                "implementationType": "none",
+                "stateMachineId": "",
+                "quantumCircuitId": "",
+                "neuralNetworkId": "",
+                "isOptional": false,
+                "isDerived": false,
+                "isId": false,
+                "isExternalId": false
+              },
+              "976f871b-4e59-4681-996f-77efad5f38f9": {
+                "id": "976f871b-4e59-4681-996f-77efad5f38f9",
+                "name": "email",
+                "type": "ClassAttribute",
+                "owner": "b0554830-8960-4632-bf0b-d62421d02445",
+                "bounds": {
+                  "x": 435.5,
+                  "y": -104.5,
                   "width": 209,
                   "height": 30
                 },
@@ -682,7 +706,7 @@
                 "owner": null,
                 "bounds": {
                   "x": 285,
-                  "y": -165,
+                  "y": -157.5,
                   "width": 150,
                   "height": 48
                 },
@@ -825,7 +849,7 @@
             },
             "assessments": {}
           },
-          "lastUpdate": "2026-10-31T09:44:53.641Z"
+          "lastUpdate": "2026-10-31T09:46:22.808Z"
         }
       ]
     },
@@ -849,7 +873,7 @@
       }
     }
   },
-  "exportedAt": "2026-10-31T09:44:53.643Z",
+  "exportedAt": "2026-10-31T09:46:22.809Z",
   "version": "2.0.0",
   "editorVersion": "1.0.0"
 }
