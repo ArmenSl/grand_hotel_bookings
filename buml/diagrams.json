@@ -1,12 +1,12 @@
 {
   "project": {
-    "id": "b7b6c1ce-3e0d-4802-95d2-0da8cdfd227c",
+    "id": "project_1793439698350_hwvd7xsm3",
     "type": "Project",
     "schemaVersion": 6,
     "name": "Grand_Hotel_Bookings",
     "description": "Hotels, rooms, guests, bookings and payments.",
-    "owner": "BESSER User",
-    "createdAt": "2026-10-31T09:40:40.873Z",
+    "owner": "BESSER",
+    "createdAt": "2026-10-31T09:41:38.351Z",
     "currentDiagramType": "ClassDiagram",
     "currentDiagramIndices": {
       "ClassDiagram": 0,
@@ -15,14 +15,820 @@
       "AgentDiagram": 0,
       "ComponentDiagram": 0,
       "DeploymentDiagram": 0,
+      "NNDiagram": 0,
       "UserDiagram": 0,
       "GUINoCodeDiagram": 0,
-      "KnowledgeGraphDiagram": 0,
       "QuantumCircuitDiagram": 0,
-      "NNDiagram": 0,
-      "BPMN": 0
+      "BPMN": 0,
+      "KnowledgeGraphDiagram": 0
     },
-    "diagrams": {},
+    "diagrams": {
+      "ClassDiagram": [
+        {
+          "id": "45c00c2f-d3d0-454c-a0d7-9b742eaa82e4",
+          "title": "Class Diagram",
+          "model": {
+            "version": "3.0.0",
+            "type": "ClassDiagram",
+            "size": {
+              "width": 1330,
+              "height": 480
+            },
+            "interactive": {
+              "elements": {},
+              "relationships": {}
+            },
+            "elements": {
+              "71855096-827c-4418-869f-065af186a7ea": {
+                "id": "71855096-827c-4418-869f-065af186a7ea",
+                "name": "Booking",
+                "type": "Class",
+                "owner": null,
+                "bounds": {
+                  "x": 75,
+                  "y": -220,
+                  "width": 210,
+                  "height": 130
+                },
+                "attributes": [
+                  "c1e6d77b-ef0c-4ed3-980a-20f58053f230",
+                  "d8be6516-0db6-463c-a81a-a24765439e62",
+                  "4e8b2ad9-c03f-471f-8626-7b438d2b620f"
+                ],
+                "methods": []
+              },
+              "c1e6d77b-ef0c-4ed3-980a-20f58053f230": {
+                "id": "c1e6d77b-ef0c-4ed3-980a-20f58053f230",
+                "name": "check_in",
+                "type": "ClassAttribute",
+                "owner": "71855096-827c-4418-869f-065af186a7ea",
+                "bounds": {
+                  "x": 75.5,
+                  "y": -179.5,
+                  "width": 209,
+                  "height": 30
+                },
+                "code": "",
+                "visibility": "public",
+                "attributeType": "date",
+                "implementationType": "none",
+                "stateMachineId": "",
+                "quantumCircuitId": "",
+                "neuralNetworkId": "",
+                "isOptional": false,
+                "isDerived": false,
+                "isId": false,
+                "isExternalId": false
+              },
+              "d8be6516-0db6-463c-a81a-a24765439e62": {
+                "id": "d8be6516-0db6-463c-a81a-a24765439e62",
+                "name": "check_out",
+                "type": "ClassAttribute",
+                "owner": "71855096-827c-4418-869f-065af186a7ea",
+                "bounds": {
+                  "x": 75.5,
+                  "y": -149.5,
+                  "width": 209,
+                  "height": 30
+                },
+                "code": "",
+                "visibility": "public",
+                "attributeType": "date",
+                "implementationType": "none",
+                "stateMachineId": "",
+                "quantumCircuitId": "",
+                "neuralNetworkId": "",
+                "isOptional": false,
+                "isDerived": false,
+                "isId": false,
+                "isExternalId": false
+              },
+              "4e8b2ad9-c03f-471f-8626-7b438d2b620f": {
+                "id": "4e8b2ad9-c03f-471f-8626-7b438d2b620f",
+                "name": "status",
+                "type": "ClassAttribute",
+                "owner": "71855096-827c-4418-869f-065af186a7ea",
+                "bounds": {
+                  "x": 75.5,
+                  "y": -119.5,
+                  "width": 209,
+                  "height": 30
+                },
+                "code": "",
+                "visibility": "public",
+                "attributeType": "BookingStatus",
+                "implementationType": "none",
+                "stateMachineId": "",
+                "quantumCircuitId": "",
+                "neuralNetworkId": "",
+                "isOptional": false,
+                "isDerived": false,
+                "isId": false,
+                "isExternalId": false
+              },
+              "79bb1a79-5d63-467e-8199-a8f9f74b114b": {
+                "id": "79bb1a79-5d63-467e-8199-a8f9f74b114b",
+                "name": "BookingStatus",
+                "type": "Enumeration",
+                "owner": null,
+                "bounds": {
+                  "x": 435,
+                  "y": 30,
+                  "width": 210,
+                  "height": 170
+                },
+                "attributes": [
+                  "2e207a89-0c33-475d-a3e2-e03ae4169779",
+                  "086a565a-b7f2-4e5c-a2e7-37743250e03d",
+                  "79d7979f-a0d4-4e34-a591-a21b7b84f756",
+                  "ddc0c9e6-3f47-4e08-bfda-5a90d4383fe7"
+                ],
+                "methods": []
+              },
+              "2e207a89-0c33-475d-a3e2-e03ae4169779": {
+                "id": "2e207a89-0c33-475d-a3e2-e03ae4169779",
+                "name": "Cancelled",
+                "type": "ClassAttribute",
+                "owner": "79bb1a79-5d63-467e-8199-a8f9f74b114b",
+                "bounds": {
+                  "x": 435.5,
+                  "y": 80.5,
+                  "width": 209,
+                  "height": 30
+                },
+                "code": "",
+                "visibility": "public",
+                "attributeType": "str",
+                "implementationType": "none",
+                "stateMachineId": "",
+                "quantumCircuitId": "",
+                "neuralNetworkId": "",
+                "isOptional": false,
+                "isDerived": false,
+                "isId": false,
+                "isExternalId": false
+              },
+              "086a565a-b7f2-4e5c-a2e7-37743250e03d": {
+                "id": "086a565a-b7f2-4e5c-a2e7-37743250e03d",
+                "name": "CheckedIn",
+                "type": "ClassAttribute",
+                "owner": "79bb1a79-5d63-467e-8199-a8f9f74b114b",
+                "bounds": {
+                  "x": 435.5,
+                  "y": 110.5,
+                  "width": 209,
+                  "height": 30
+                },
+                "code": "",
+                "visibility": "public",
+                "attributeType": "str",
+                "implementationType": "none",
+                "stateMachineId": "",
+                "quantumCircuitId": "",
+                "neuralNetworkId": "",
+                "isOptional": false,
+                "isDerived": false,
+                "isId": false,
+                "isExternalId": false
+              },
+              "79d7979f-a0d4-4e34-a591-a21b7b84f756": {
+                "id": "79d7979f-a0d4-4e34-a591-a21b7b84f756",
+                "name": "Confirmed",
+                "type": "ClassAttribute",
+                "owner": "79bb1a79-5d63-467e-8199-a8f9f74b114b",
+                "bounds": {
+                  "x": 435.5,
+                  "y": 140.5,
+                  "width": 209,
+                  "height": 30
+                },
+                "code": "",
+                "visibility": "public",
+                "attributeType": "str",
+                "implementationType": "none",
+                "stateMachineId": "",
+                "quantumCircuitId": "",
+                "neuralNetworkId": "",
+                "isOptional": false,
+                "isDerived": false,
+                "isId": false,
+                "isExternalId": false
+              },
+              "ddc0c9e6-3f47-4e08-bfda-5a90d4383fe7": {
+                "id": "ddc0c9e6-3f47-4e08-bfda-5a90d4383fe7",
+                "name": "Pending",
+                "type": "ClassAttribute",
+                "owner": "79bb1a79-5d63-467e-8199-a8f9f74b114b",
+                "bounds": {
+                  "x": 435.5,
+                  "y": 170.5,
+                  "width": 209,
+                  "height": 30
+                },
+                "code": "",
+                "visibility": "public",
+                "attributeType": "str",
+                "implementationType": "none",
+                "stateMachineId": "",
+                "quantumCircuitId": "",
+                "neuralNetworkId": "",
+                "isOptional": false,
+                "isDerived": false,
+                "isId": false,
+                "isExternalId": false
+              },
+              "b0554830-8960-4632-bf0b-d62421d02445": {
+                "id": "b0554830-8960-4632-bf0b-d62421d02445",
+                "name": "Guest",
+                "type": "Class",
+                "owner": null,
+                "bounds": {
+                  "x": 435,
+                  "y": -205,
+                  "width": 210,
+                  "height": 100
+                },
+                "attributes": [
+                  "8a580295-730c-4d48-83de-bd2fcbbef680",
+                  "36c3c82e-b86d-4406-8772-03e31a02849f"
+                ],
+                "methods": []
+              },
+              "8a580295-730c-4d48-83de-bd2fcbbef680": {
+                "id": "8a580295-730c-4d48-83de-bd2fcbbef680",
+                "name": "name",
+                "type": "ClassAttribute",
+                "owner": "b0554830-8960-4632-bf0b-d62421d02445",
+                "bounds": {
+                  "x": 435.5,
+                  "y": -164.5,
+                  "width": 209,
+                  "height": 30
+                },
+                "code": "",
+                "visibility": "public",
+                "attributeType": "str",
+                "implementationType": "none",
+                "stateMachineId": "",
+                "quantumCircuitId": "",
+                "neuralNetworkId": "",
+                "isOptional": false,
+                "isDerived": false,
+                "isId": false,
+                "isExternalId": false
+              },
+              "36c3c82e-b86d-4406-8772-03e31a02849f": {
+                "id": "36c3c82e-b86d-4406-8772-03e31a02849f",
+                "name": "phone",
+                "type": "ClassAttribute",
+                "owner": "b0554830-8960-4632-bf0b-d62421d02445",
+                "bounds": {
+                  "x": 435.5,
+                  "y": -134.5,
+                  "width": 209,
+                  "height": 30
+                },
+                "code": "",
+                "visibility": "public",
+                "attributeType": "str",
+                "implementationType": "none",
+                "stateMachineId": "",
+                "quantumCircuitId": "",
+                "neuralNetworkId": "",
+                "isOptional": false,
+                "isDerived": false,
+                "isId": false,
+                "isExternalId": false
+              },
+              "6ecfd547-7b31-4693-a67d-bfda702aefbf": {
+                "id": "6ecfd547-7b31-4693-a67d-bfda702aefbf",
+                "name": "Hotel",
+                "type": "Class",
+                "owner": null,
+                "bounds": {
+                  "x": -645,
+                  "y": -220,
+                  "width": 210,
+                  "height": 130
+                },
+                "attributes": [
+                  "39761b91-1502-44fd-be71-e01bf5a8a6e2",
+                  "5c182e53-b8f8-460f-85e8-ec16553f05f4",
+                  "cdf47dc7-7c7e-48d9-90e8-2862e206ffdd"
+                ],
+                "methods": []
+              },
+              "39761b91-1502-44fd-be71-e01bf5a8a6e2": {
+                "id": "39761b91-1502-44fd-be71-e01bf5a8a6e2",
+                "name": "name",
+                "type": "ClassAttribute",
+                "owner": "6ecfd547-7b31-4693-a67d-bfda702aefbf",
+                "bounds": {
+                  "x": -644.5,
+                  "y": -179.5,
+                  "width": 209,
+                  "height": 30
+                },
+                "code": "",
+                "visibility": "public",
+                "attributeType": "str",
+                "implementationType": "none",
+                "stateMachineId": "",
+                "quantumCircuitId": "",
+                "neuralNetworkId": "",
+                "isOptional": false,
+                "isDerived": false,
+                "isId": false,
+                "isExternalId": false
+              },
+              "5c182e53-b8f8-460f-85e8-ec16553f05f4": {
+                "id": "5c182e53-b8f8-460f-85e8-ec16553f05f4",
+                "name": "stars",
+                "type": "ClassAttribute",
+                "owner": "6ecfd547-7b31-4693-a67d-bfda702aefbf",
+                "bounds": {
+                  "x": -644.5,
+                  "y": -149.5,
+                  "width": 209,
+                  "height": 30
+                },
+                "code": "",
+                "visibility": "public",
+                "attributeType": "int",
+                "implementationType": "none",
+                "stateMachineId": "",
+                "quantumCircuitId": "",
+                "neuralNetworkId": "",
+                "isOptional": false,
+                "isDerived": false,
+                "isId": false,
+                "isExternalId": false
+              },
+              "cdf47dc7-7c7e-48d9-90e8-2862e206ffdd": {
+                "id": "cdf47dc7-7c7e-48d9-90e8-2862e206ffdd",
+                "name": "town",
+                "type": "ClassAttribute",
+                "owner": "6ecfd547-7b31-4693-a67d-bfda702aefbf",
+                "bounds": {
+                  "x": -644.5,
+                  "y": -119.5,
+                  "width": 209,
+                  "height": 30
+                },
+                "code": "",
+                "visibility": "public",
+                "attributeType": "str",
+                "implementationType": "none",
+                "stateMachineId": "",
+                "quantumCircuitId": "",
+                "neuralNetworkId": "",
+                "isOptional": false,
+                "isDerived": false,
+                "isId": false,
+                "isExternalId": false
+              },
+              "9bfcb2b4-0a99-4c85-b8f5-28cb846dba7d": {
+                "id": "9bfcb2b4-0a99-4c85-b8f5-28cb846dba7d",
+                "name": "Payment",
+                "type": "Class",
+                "owner": null,
+                "bounds": {
+                  "x": 75,
+                  "y": 50,
+                  "width": 210,
+                  "height": 100
+                },
+                "attributes": [
+                  "98c01ce5-d989-4da7-a03a-260dbe9a78d4",
+                  "7ff81512-e8d0-4a8f-947b-d207d979b4e9"
+                ],
+                "methods": []
+              },
+              "98c01ce5-d989-4da7-a03a-260dbe9a78d4": {
+                "id": "98c01ce5-d989-4da7-a03a-260dbe9a78d4",
+                "name": "amount",
+                "type": "ClassAttribute",
+                "owner": "9bfcb2b4-0a99-4c85-b8f5-28cb846dba7d",
+                "bounds": {
+                  "x": 75.5,
+                  "y": 90.5,
+                  "width": 209,
+                  "height": 30
+                },
+                "code": "",
+                "visibility": "public",
+                "attributeType": "float",
+                "implementationType": "none",
+                "stateMachineId": "",
+                "quantumCircuitId": "",
+                "neuralNetworkId": "",
+                "isOptional": false,
+                "isDerived": false,
+                "isId": false,
+                "isExternalId": false
+              },
+              "7ff81512-e8d0-4a8f-947b-d207d979b4e9": {
+                "id": "7ff81512-e8d0-4a8f-947b-d207d979b4e9",
+                "name": "paid_on",
+                "type": "ClassAttribute",
+                "owner": "9bfcb2b4-0a99-4c85-b8f5-28cb846dba7d",
+                "bounds": {
+                  "x": 75.5,
+                  "y": 120.5,
+                  "width": 209,
+                  "height": 30
+                },
+                "code": "",
+                "visibility": "public",
+                "attributeType": "date",
+                "implementationType": "none",
+                "stateMachineId": "",
+                "quantumCircuitId": "",
+                "neuralNetworkId": "",
+                "isOptional": false,
+                "isDerived": false,
+                "isId": false,
+                "isExternalId": false
+              },
+              "7485c818-4eb4-4c59-bd8c-e46028d932b3": {
+                "id": "7485c818-4eb4-4c59-bd8c-e46028d932b3",
+                "name": "Room",
+                "type": "Class",
+                "owner": null,
+                "bounds": {
+                  "x": -285,
+                  "y": -220,
+                  "width": 210,
+                  "height": 130
+                },
+                "attributes": [
+                  "e8106aef-624f-4794-baf3-a2519225db65",
+                  "c3697967-e5e9-42fc-a93e-911490384749",
+                  "f89fb459-541f-4735-9f80-bb00647c3747"
+                ],
+                "methods": []
+              },
+              "e8106aef-624f-4794-baf3-a2519225db65": {
+                "id": "e8106aef-624f-4794-baf3-a2519225db65",
+                "name": "number",
+                "type": "ClassAttribute",
+                "owner": "7485c818-4eb4-4c59-bd8c-e46028d932b3",
+                "bounds": {
+                  "x": -284.5,
+                  "y": -179.5,
+                  "width": 209,
+                  "height": 30
+                },
+                "code": "",
+                "visibility": "public",
+                "attributeType": "str",
+                "implementationType": "none",
+                "stateMachineId": "",
+                "quantumCircuitId": "",
+                "neuralNetworkId": "",
+                "isOptional": false,
+                "isDerived": false,
+                "isId": false,
+                "isExternalId": false
+              },
+              "c3697967-e5e9-42fc-a93e-911490384749": {
+                "id": "c3697967-e5e9-42fc-a93e-911490384749",
+                "name": "price_per_night",
+                "type": "ClassAttribute",
+                "owner": "7485c818-4eb4-4c59-bd8c-e46028d932b3",
+                "bounds": {
+                  "x": -284.5,
+                  "y": -149.5,
+                  "width": 209,
+                  "height": 30
+                },
+                "code": "",
+                "visibility": "public",
+                "attributeType": "float",
+                "implementationType": "none",
+                "stateMachineId": "",
+                "quantumCircuitId": "",
+                "neuralNetworkId": "",
+                "isOptional": false,
+                "isDerived": false,
+                "isId": false,
+                "isExternalId": false
+              },
+              "f89fb459-541f-4735-9f80-bb00647c3747": {
+                "id": "f89fb459-541f-4735-9f80-bb00647c3747",
+                "name": "type",
+                "type": "ClassAttribute",
+                "owner": "7485c818-4eb4-4c59-bd8c-e46028d932b3",
+                "bounds": {
+                  "x": -284.5,
+                  "y": -119.5,
+                  "width": 209,
+                  "height": 30
+                },
+                "code": "",
+                "visibility": "public",
+                "attributeType": "RoomType",
+                "implementationType": "none",
+                "stateMachineId": "",
+                "quantumCircuitId": "",
+                "neuralNetworkId": "",
+                "isOptional": false,
+                "isDerived": false,
+                "isId": false,
+                "isExternalId": false
+              },
+              "218a51b6-db07-401f-b4ef-6b68b51a096a": {
+                "id": "218a51b6-db07-401f-b4ef-6b68b51a096a",
+                "name": "RoomType",
+                "type": "Enumeration",
+                "owner": null,
+                "bounds": {
+                  "x": -285,
+                  "y": 30,
+                  "width": 210,
+                  "height": 140
+                },
+                "attributes": [
+                  "09be2b90-f1d4-4962-8bf6-f36c70372637",
+                  "72330ce8-128d-4eb9-a3da-08e1c8896304",
+                  "e8e4a607-4dcf-4514-830b-e8adba7bc1f5"
+                ],
+                "methods": []
+              },
+              "09be2b90-f1d4-4962-8bf6-f36c70372637": {
+                "id": "09be2b90-f1d4-4962-8bf6-f36c70372637",
+                "name": "Double",
+                "type": "ClassAttribute",
+                "owner": "218a51b6-db07-401f-b4ef-6b68b51a096a",
+                "bounds": {
+                  "x": -284.5,
+                  "y": 80.5,
+                  "width": 209,
+                  "height": 30
+                },
+                "code": "",
+                "visibility": "public",
+                "attributeType": "str",
+                "implementationType": "none",
+                "stateMachineId": "",
+                "quantumCircuitId": "",
+                "neuralNetworkId": "",
+                "isOptional": false,
+                "isDerived": false,
+                "isId": false,
+                "isExternalId": false
+              },
+              "72330ce8-128d-4eb9-a3da-08e1c8896304": {
+                "id": "72330ce8-128d-4eb9-a3da-08e1c8896304",
+                "name": "Single",
+                "type": "ClassAttribute",
+                "owner": "218a51b6-db07-401f-b4ef-6b68b51a096a",
+                "bounds": {
+                  "x": -284.5,
+                  "y": 110.5,
+                  "width": 209,
+                  "height": 30
+                },
+                "code": "",
+                "visibility": "public",
+                "attributeType": "str",
+                "implementationType": "none",
+                "stateMachineId": "",
+                "quantumCircuitId": "",
+                "neuralNetworkId": "",
+                "isOptional": false,
+                "isDerived": false,
+                "isId": false,
+                "isExternalId": false
+              },
+              "e8e4a607-4dcf-4514-830b-e8adba7bc1f5": {
+                "id": "e8e4a607-4dcf-4514-830b-e8adba7bc1f5",
+                "name": "Suite",
+                "type": "ClassAttribute",
+                "owner": "218a51b6-db07-401f-b4ef-6b68b51a096a",
+                "bounds": {
+                  "x": -284.5,
+                  "y": 140.5,
+                  "width": 209,
+                  "height": 30
+                },
+                "code": "",
+                "visibility": "public",
+                "attributeType": "str",
+                "implementationType": "none",
+                "stateMachineId": "",
+                "quantumCircuitId": "",
+                "neuralNetworkId": "",
+                "isOptional": false,
+                "isDerived": false,
+                "isId": false,
+                "isExternalId": false
+              }
+            },
+            "relationships": {
+              "e41596c8-8925-40d2-8415-f2e6ffc81744": {
+                "id": "e41596c8-8925-40d2-8415-f2e6ffc81744",
+                "name": "booking_payments",
+                "type": "ClassBidirectional",
+                "owner": null,
+                "bounds": {
+                  "x": 105.625,
+                  "y": -90,
+                  "width": 104.1640625,
+                  "height": 149
+                },
+                "path": [
+                  {
+                    "x": 74.375,
+                    "y": 0
+                  },
+                  {
+                    "x": 74.375,
+                    "y": 140
+                  }
+                ],
+                "source": {
+                  "direction": "Down",
+                  "element": "71855096-827c-4418-869f-065af186a7ea",
+                  "multiplicity": "1",
+                  "role": "booking",
+                  "navigable": true,
+                  "bounds": {
+                    "x": -440,
+                    "y": -235,
+                    "width": 0,
+                    "height": 0
+                  }
+                },
+                "target": {
+                  "direction": "Up",
+                  "element": "9bfcb2b4-0a99-4c85-b8f5-28cb846dba7d",
+                  "multiplicity": "0..*",
+                  "role": "payments",
+                  "navigable": true,
+                  "bounds": {
+                    "x": -300,
+                    "y": -50,
+                    "width": 0,
+                    "height": 0
+                  }
+                },
+                "isManuallyLayouted": false
+              },
+              "8a2bf446-a767-49c3-b176-c4bf9ce5b94f": {
+                "id": "8a2bf446-a767-49c3-b176-c4bf9ce5b94f",
+                "name": "guest_bookings",
+                "type": "ClassBidirectional",
+                "owner": null,
+                "bounds": {
+                  "x": 285,
+                  "y": -165,
+                  "width": 150,
+                  "height": 48
+                },
+                "path": [
+                  {
+                    "x": 0,
+                    "y": 10
+                  },
+                  {
+                    "x": 150,
+                    "y": 10
+                  }
+                ],
+                "source": {
+                  "direction": "Right",
+                  "element": "71855096-827c-4418-869f-065af186a7ea",
+                  "multiplicity": "0..*",
+                  "role": "bookings",
+                  "navigable": true,
+                  "bounds": {
+                    "x": -440,
+                    "y": -235,
+                    "width": 0,
+                    "height": 0
+                  }
+                },
+                "target": {
+                  "direction": "Left",
+                  "element": "b0554830-8960-4632-bf0b-d62421d02445",
+                  "multiplicity": "1",
+                  "role": "guest",
+                  "navigable": true,
+                  "bounds": {
+                    "x": 0,
+                    "y": -250,
+                    "width": 0,
+                    "height": 0
+                  }
+                },
+                "isManuallyLayouted": false
+              },
+              "31a3dec0-7f1d-4487-a084-501cf176fcd5": {
+                "id": "31a3dec0-7f1d-4487-a084-501cf176fcd5",
+                "name": "hotel_rooms",
+                "type": "ClassBidirectional",
+                "owner": null,
+                "bounds": {
+                  "x": -435,
+                  "y": -165,
+                  "width": 150,
+                  "height": 48
+                },
+                "path": [
+                  {
+                    "x": 0,
+                    "y": 10
+                  },
+                  {
+                    "x": 150,
+                    "y": 10
+                  }
+                ],
+                "source": {
+                  "direction": "Right",
+                  "element": "6ecfd547-7b31-4693-a67d-bfda702aefbf",
+                  "multiplicity": "1",
+                  "role": "hotel",
+                  "navigable": true,
+                  "bounds": {
+                    "x": -440,
+                    "y": -35,
+                    "width": 0,
+                    "height": 0
+                  }
+                },
+                "target": {
+                  "direction": "Left",
+                  "element": "7485c818-4eb4-4c59-bd8c-e46028d932b3",
+                  "multiplicity": "0..*",
+                  "role": "rooms",
+                  "navigable": true,
+                  "bounds": {
+                    "x": 0,
+                    "y": -35,
+                    "width": 0,
+                    "height": 0
+                  }
+                },
+                "isManuallyLayouted": false
+              },
+              "9f86b90a-a84b-45dd-b023-c28e8bb5e93a": {
+                "id": "9f86b90a-a84b-45dd-b023-c28e8bb5e93a",
+                "name": "room_bookings",
+                "type": "ClassBidirectional",
+                "owner": null,
+                "bounds": {
+                  "x": -75,
+                  "y": -165,
+                  "width": 150,
+                  "height": 48
+                },
+                "path": [
+                  {
+                    "x": 0,
+                    "y": 10
+                  },
+                  {
+                    "x": 150,
+                    "y": 10
+                  }
+                ],
+                "source": {
+                  "direction": "Right",
+                  "element": "7485c818-4eb4-4c59-bd8c-e46028d932b3",
+                  "multiplicity": "1",
+                  "role": "room",
+                  "navigable": true,
+                  "bounds": {
+                    "x": 0,
+                    "y": -35,
+                    "width": 0,
+                    "height": 0
+                  }
+                },
+                "target": {
+                  "direction": "Left",
+                  "element": "71855096-827c-4418-869f-065af186a7ea",
+                  "multiplicity": "0..*",
+                  "role": "bookings",
+                  "navigable": true,
+                  "bounds": {
+                    "x": -440,
+                    "y": -235,
+                    "width": 0,
+                    "height": 0
+                  }
+                },
+                "isManuallyLayouted": false
+              }
+            },
+            "assessments": {}
+          },
+          "lastUpdate": "2026-10-31T09:44:53.641Z"
+        }
+      ]
+    },
     "settings": {
       "defaultDiagramType": "ClassDiagram",
       "autoSave": true,
@@ -40,11 +846,10 @@
         "ComponentDiagram": true,
         "DeploymentDiagram": true,
         "KnowledgeGraphDiagram": true
-      },
-      "preferredInterface": "model"
+      }
     }
   },
-  "exportedAt": "2026-10-31T09:40:43.499Z",
+  "exportedAt": "2026-10-31T09:44:53.643Z",
   "version": "2.0.0",
   "editorVersion": "1.0.0"
 }
