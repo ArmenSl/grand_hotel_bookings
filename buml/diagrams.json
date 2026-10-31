@@ -1,0 +1,50 @@
+{
+  "project": {
+    "id": "b7b6c1ce-3e0d-4802-95d2-0da8cdfd227c",
+    "type": "Project",
+    "schemaVersion": 6,
+    "name": "Grand_Hotel_Bookings",
+    "description": "Hotels, rooms, guests, bookings and payments.",
+    "owner": "BESSER User",
+    "createdAt": "2026-10-31T09:40:40.873Z",
+    "currentDiagramType": "ClassDiagram",
+    "currentDiagramIndices": {
+      "ClassDiagram": 0,
+      "ObjectDiagram": 0,
+      "StateMachineDiagram": 0,
+      "AgentDiagram": 0,
+      "ComponentDiagram": 0,
+      "DeploymentDiagram": 0,
+      "UserDiagram": 0,
+      "GUINoCodeDiagram": 0,
+      "KnowledgeGraphDiagram": 0,
+      "QuantumCircuitDiagram": 0,
+      "NNDiagram": 0,
+      "BPMN": 0
+    },
+    "diagrams": {},
+    "settings": {
+      "defaultDiagramType": "ClassDiagram",
+      "autoSave": true,
+      "collaborationEnabled": false,
+      "perspectives": {
+        "ClassDiagram": true,
+        "ObjectDiagram": true,
+        "StateMachineDiagram": true,
+        "AgentDiagram": true,
+        "UserDiagram": true,
+        "GUINoCodeDiagram": true,
+        "QuantumCircuitDiagram": true,
+        "NNDiagram": true,
+        "BPMN": true,
+        "ComponentDiagram": true,
+        "DeploymentDiagram": true,
+        "KnowledgeGraphDiagram": true
+      },
+      "preferredInterface": "model"
+    }
+  },
+  "exportedAt": "2026-10-31T09:40:43.499Z",
+  "version": "2.0.0",
+  "editorVersion": "1.0.0"
+}
