@@ -32,7 +32,7 @@
             "type": "ClassDiagram",
             "size": {
               "width": 1420,
-              "height": 480
+              "height": 720
             },
             "interactive": {
               "elements": {},
@@ -710,6 +710,69 @@
                 "isDerived": false,
                 "isId": false,
                 "isExternalId": false
+              },
+              "db85672b-6276-4575-be8a-4f7519c55f74": {
+                "id": "db85672b-6276-4575-be8a-4f7519c55f74",
+                "name": "Amenity",
+                "type": "Class",
+                "owner": null,
+                "bounds": {
+                  "x": -690,
+                  "y": 240,
+                  "width": 160,
+                  "height": 100
+                },
+                "attributes": [
+                  "f2866599-caca-4265-9d44-da061f142ba1",
+                  "d72a0d0c-1509-46bd-b556-4ecf08a4e6e2"
+                ],
+                "methods": []
+              },
+              "f2866599-caca-4265-9d44-da061f142ba1": {
+                "id": "f2866599-caca-4265-9d44-da061f142ba1",
+                "name": "name",
+                "type": "ClassAttribute",
+                "owner": "db85672b-6276-4575-be8a-4f7519c55f74",
+                "bounds": {
+                  "x": -689.5,
+                  "y": 280.5,
+                  "width": 159,
+                  "height": 30
+                },
+                "code": "",
+                "visibility": "public",
+                "attributeType": "str",
+                "implementationType": "none",
+                "stateMachineId": "",
+                "quantumCircuitId": "",
+                "neuralNetworkId": "",
+                "isOptional": false,
+                "isDerived": false,
+                "isId": false,
+                "isExternalId": false
+              },
+              "d72a0d0c-1509-46bd-b556-4ecf08a4e6e2": {
+                "id": "d72a0d0c-1509-46bd-b556-4ecf08a4e6e2",
+                "name": "price",
+                "type": "ClassAttribute",
+                "owner": "db85672b-6276-4575-be8a-4f7519c55f74",
+                "bounds": {
+                  "x": -689.5,
+                  "y": 310.5,
+                  "width": 159,
+                  "height": 30
+                },
+                "code": "",
+                "visibility": "public",
+                "attributeType": "float",
+                "implementationType": "none",
+                "stateMachineId": "",
+                "quantumCircuitId": "",
+                "neuralNetworkId": "",
+                "isOptional": false,
+                "isDerived": false,
+                "isId": false,
+                "isExternalId": false
               }
             },
             "relationships": {
@@ -912,7 +975,7 @@
             },
             "assessments": {}
           },
-          "lastUpdate": "2026-10-31T09:48:20.397Z"
+          "lastUpdate": "2026-10-31T09:49:25.533Z"
         }
       ]
     },
@@ -936,7 +999,7 @@
       }
     }
   },
-  "exportedAt": "2026-10-31T09:48:20.398Z",
+  "exportedAt": "2026-10-31T09:49:25.534Z",
   "version": "2.0.0",
   "editorVersion": "1.0.0"
 }
