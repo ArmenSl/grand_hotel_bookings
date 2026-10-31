@@ -1,6 +1,6 @@
 {
   "project": {
-    "id": "project_1793439698350_hwvd7xsm3",
+    "id": "b7b6c1ce-3e0d-4802-95d2-0da8cdfd227c",
     "type": "Project",
     "schemaVersion": 6,
     "name": "Grand_Hotel_Bookings",
@@ -31,7 +31,7 @@
             "version": "3.0.0",
             "type": "ClassDiagram",
             "size": {
-              "width": 1330,
+              "width": 1420,
               "height": 480
             },
             "interactive": {
@@ -647,6 +647,69 @@
                 "isDerived": false,
                 "isId": false,
                 "isExternalId": false
+              },
+              "f1b74c9a-3fd6-4106-9158-ed13f200a3d7": {
+                "id": "f1b74c9a-3fd6-4106-9158-ed13f200a3d7",
+                "name": "Review",
+                "type": "Class",
+                "owner": null,
+                "bounds": {
+                  "x": -690,
+                  "y": 30,
+                  "width": 160,
+                  "height": 100
+                },
+                "attributes": [
+                  "06fbd385-301a-4efa-8844-7082e7b5ca2e",
+                  "9fe514df-25d8-433b-a764-26fb3375bf89"
+                ],
+                "methods": []
+              },
+              "06fbd385-301a-4efa-8844-7082e7b5ca2e": {
+                "id": "06fbd385-301a-4efa-8844-7082e7b5ca2e",
+                "name": "rating",
+                "type": "ClassAttribute",
+                "owner": "f1b74c9a-3fd6-4106-9158-ed13f200a3d7",
+                "bounds": {
+                  "x": -689.5,
+                  "y": 70.5,
+                  "width": 159,
+                  "height": 30
+                },
+                "code": "",
+                "visibility": "public",
+                "attributeType": "int",
+                "implementationType": "none",
+                "stateMachineId": "",
+                "quantumCircuitId": "",
+                "neuralNetworkId": "",
+                "isOptional": false,
+                "isDerived": false,
+                "isId": false,
+                "isExternalId": false
+              },
+              "9fe514df-25d8-433b-a764-26fb3375bf89": {
+                "id": "9fe514df-25d8-433b-a764-26fb3375bf89",
+                "name": "comment",
+                "type": "ClassAttribute",
+                "owner": "f1b74c9a-3fd6-4106-9158-ed13f200a3d7",
+                "bounds": {
+                  "x": -689.5,
+                  "y": 100.5,
+                  "width": 159,
+                  "height": 30
+                },
+                "code": "",
+                "visibility": "public",
+                "attributeType": "str",
+                "implementationType": "none",
+                "stateMachineId": "",
+                "quantumCircuitId": "",
+                "neuralNetworkId": "",
+                "isOptional": false,
+                "isDerived": false,
+                "isId": false,
+                "isExternalId": false
               }
             },
             "relationships": {
@@ -849,7 +912,7 @@
             },
             "assessments": {}
           },
-          "lastUpdate": "2026-10-31T09:46:22.808Z"
+          "lastUpdate": "2026-10-31T09:48:20.397Z"
         }
       ]
     },
@@ -873,7 +936,7 @@
       }
     }
   },
-  "exportedAt": "2026-10-31T09:46:22.809Z",
+  "exportedAt": "2026-10-31T09:48:20.398Z",
   "version": "2.0.0",
   "editorVersion": "1.0.0"
 }

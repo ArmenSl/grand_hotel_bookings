@@ -39,6 +39,7 @@ Guest = Class(name="Guest")
 Hotel = Class(name="Hotel")
 Payment = Class(name="Payment")
 Room = Class(name="Room")
+Review = Class(name="Review")
 
 # Booking class attributes and methods
 Booking_check_in: Property = Property(name="check_in", type=DateType)
@@ -68,6 +69,11 @@ Room_number: Property = Property(name="number", type=StringType)
 Room_price_per_night: Property = Property(name="price_per_night", type=FloatType)
 Room_type: Property = Property(name="type", type=RoomType)
 Room.attributes={Room_number, Room_price_per_night, Room_type}
+
+# Review class attributes and methods
+Review_rating: Property = Property(name="rating", type=IntegerType)
+Review_comment: Property = Property(name="comment", type=StringType)
+Review.attributes={Review_comment, Review_rating}
 
 # Relationships
 booking_payments: BinaryAssociation = BinaryAssociation(
@@ -102,7 +108,7 @@ room_bookings: BinaryAssociation = BinaryAssociation(
 # Domain Model
 domain_model = DomainModel(
     name="Class_Diagram",
-    types={Booking, Guest, Hotel, Payment, Room, BookingStatus, RoomType},
+    types={Booking, Guest, Hotel, Payment, Room, Review, BookingStatus, RoomType},
     associations={booking_payments, guest_bookings, hotel_rooms, room_bookings},
     generalizations=set(),
     metadata=None
